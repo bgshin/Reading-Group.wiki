@@ -1,0 +1,20 @@
+# Emory NLP Reading Group - Fall 2018 
+
+## About the reading group
+* Place: N436
+* Time: 1 hour (Every Monday 11:30AM-12:30PM)
+* 10 min presentation, 5 min discussion
+  * Try to convey key idea
+  * Ex) Motivation, Method, Data, Experiment, Thoughts
+* 4 presentations at one meeting
+  * Please volunteer to present - Just write down your name with paper info schedule section below
+* Paper selection guideline: any paper published in NLP or Machine learning
+  * Ex) ACL, NAACL, EMNLP, AAAI, ICML, NIPS, ICLR, ...
+
+
+## Schedule
+### Sep/24
+* Bonggun Shin - Distributed Representations of Sentences and Documents, ICML, 2014
+* NextPerson - Title, Venue, Year
+
+
