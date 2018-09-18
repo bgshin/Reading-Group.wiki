@@ -6,6 +6,7 @@
 * 10 min presentation, 5 min discussion
   * Try to convey key idea
   * Ex) Motivation, Method, Data, Experiment, Thoughts
+  * Upload the presented slide in this repository
 * 4 presentations at one meeting
   * Please volunteer to present - Just write down your name with paper info in the schedule section below
 * Paper selection guideline: any paper published in NLP or Machine learning
