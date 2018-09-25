@@ -7,7 +7,7 @@
   * Try to convey key idea
   * Ex) Motivation, Method, Data, Experiment, Thoughts
   * Upload the presented slide in this repository (location: [project_root]/slides/)
-    * FileFormant: [week number]_[keyword]_[your name].pdf
+    * FileFormant: [week number]\_[keyword]\_[your name].pdf
       * Example: W1_Doc2vec_Bonggun.pdf
 * 3~4 presentations at one meeting
   * Please volunteer to present - Just write down your name with paper info in the schedule section below
