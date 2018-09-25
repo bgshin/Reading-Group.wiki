@@ -7,7 +7,7 @@
   * Try to convey key idea
   * Ex) Motivation, Method, Data, Experiment, Thoughts
   * Upload the presented slide in this repository
-* 4 presentations at one meeting
+* 3~4 presentations at one meeting
   * Please volunteer to present - Just write down your name with paper info in the schedule section below
 * Paper selection guideline: any paper published in NLP or Machine learning
   * Ex) ACL, NAACL, EMNLP, AAAI, ICML, NIPS, ICLR, ...
@@ -16,6 +16,8 @@
 ## Schedule
 ### Sep/24/2018
 * Bonggun Shin - Distributed Representations of Sentences and Documents, ICML, 2014
+
+### Oct/01/2018
 * NextPerson - Title, Venue, Year
 
 
