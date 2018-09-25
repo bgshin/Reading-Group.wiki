@@ -14,10 +14,10 @@
 
 
 ## Schedule
-### Sep/24/2018
+### [W1] Sep/24/2018
 * Bonggun Shin - Distributed Representations of Sentences and Documents, ICML, 2014
 
-### Oct/01/2018
+### [W2] Oct/01/2018
 * NextPerson - Title, Venue, Year
 
 
