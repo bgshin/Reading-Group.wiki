@@ -20,6 +20,7 @@
 * Bonggun Shin - Distributed Representations of Sentences and Documents, ICML, 2014
 
 ### [W2] Oct/01/2018
+* Bonggun Shin - Learning how to Active Learn: A Deep Reinforcement Learning Approach, EMNLP, 2017
 * NextPerson - Title, Venue, Year
 
 
