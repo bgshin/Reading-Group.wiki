@@ -20,9 +20,11 @@
 * Bonggun Shin - Distributed Representations of Sentences and Documents, ICML, 2014
 
 ### [W2] Oct/01/2018
-* Bonggun Shin - Learning how to Active Learn: A Deep Reinforcement Learning Approach, EMNLP, 2017
 * Jose Coves - End-to-end Neural Coreference Resolution, EMNLP, 2017
 * Robert Thorstad - Reading the Tea Leaves: How Humans Interpret Topic Models, NIPS, 2009
 * NextPerson - Title, Venue, Year
+
+### [W3] Oct/15/2018
+* Bonggun Shin - Learning how to Active Learn: A Deep Reinforcement Learning Approach, EMNLP, 2017
 
 
