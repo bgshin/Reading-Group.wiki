@@ -27,3 +27,7 @@
 * Bonggun Shin - Learning how to Active Learn: A Deep Reinforcement Learning Approach, EMNLP, 2017
 * NextPerson - Title, Venue, Year
 
+### [W4] Oct/22/2018
+* Robert Thorstad - Topic Compositional Neural Language Model, AISTATS, 2018 (https://arxiv.org/pdf/1712.09783.pdf)
+
+
