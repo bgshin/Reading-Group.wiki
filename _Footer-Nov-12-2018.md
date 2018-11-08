@@ -1,1 +1,0 @@
-Kenton Lee, Luheng He, Luke Zettlemoyer, Higher-order Coreference Resolution with Coarse-to-fine Inference, NAACL 2018
