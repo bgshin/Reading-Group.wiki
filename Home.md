@@ -29,5 +29,8 @@
 ### [W4] Oct/22/2018
 * Robert Thorstad - Topic Compositional Neural Language Model, AISTATS, 2018 (https://arxiv.org/pdf/1712.09783.pdf)
 
+### [W6] Nov/12/2018
+* Liyan Xu - Higher-order Coreference Resolution with Coarse-to-fine Inference, NAACL 2018
+
 
 
