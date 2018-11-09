@@ -31,6 +31,7 @@
 
 ### [W6] Nov/12/2018
 * Liyan Xu - Higher-order Coreference Resolution with Coarse-to-fine Inference, NAACL, 2018
+* Jose Coves - Nested Named Entity Recognition Revisited, NAACL, 2018
 
 
 
