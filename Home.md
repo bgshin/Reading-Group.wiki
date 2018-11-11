@@ -30,8 +30,9 @@
 * Robert Thorstad - Topic Compositional Neural Language Model, AISTATS, 2018 (https://arxiv.org/pdf/1712.09783.pdf)
 
 ### [W6] Nov/12/2018
-* Liyan Xu - Higher-order Coreference Resolution with Coarse-to-fine Inference, NAACL, 2018
+* Liyan Xu - Graph Attention Networks, ICLR, 2018
 * Jose Coves - Nested Named Entity Recognition Revisited, NAACL, 2018
 
-
+### [W7] Nov/19/2018
+* Liyan Xu - Higher-order Coreference Resolution with Coarse-to-fine Inference, NAACL, 2018
 
