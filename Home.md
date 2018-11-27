@@ -36,3 +36,6 @@
 ### [W7] Nov/19/2018
 * Liyan Xu - Higher-order Coreference Resolution with Coarse-to-fine Inference, NAACL, 2018
 
+### [W9] Dec/4/2018
+* Robert Thorstad - Relational inductive biases, deep learning, and graph networks (https://arxiv.org/pdf/1806.01261.pdf)
+
